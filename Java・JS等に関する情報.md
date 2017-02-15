@@ -20,11 +20,12 @@
 * [マルチスレッドプログラミング＠TECHSCORE](http://www.techscore.com/tech/Java/JavaSE/Thread/index/)
 * [マルチスレッドプログラミング＠keicode](http://java.keicode.com/lang/multithreading.php)
 
-# JavaScript
+# JS(JavaScript)
 * [JavaScript入門＠ドットインストール](http://dotinstall.com/lessons/basic_javascript_v2)
 * [マンガでわかるJavaScriptプログラミング講座](http://manga.crocro.com/?cat=js&pg=index)
 * [とほほのJavaScript入門](http://www.tohoho-web.com/js/index.htm)
-## まとめサイト
+
+## JSまとめサイト
 * [初心者～中上級者まで！JavaScriptが学べる学習サイト12選](https://career.levtech.jp/guide/knowhow/article/53/)
 * [初心者でもほぼ無料でJavaScriptを勉強できるコンテンツ17選](http://bit.ly/1DKlQbC)
 * [JavaScript入門に最適なチュートリアルサイトまとめ・比較](https://mayonez.jp/1153)
