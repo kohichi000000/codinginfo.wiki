@@ -30,6 +30,8 @@
 * [マンガでわかるJavaScriptプログラミング講座](http://manga.crocro.com/?cat=js&pg=index)
 * [とほほのJavaScriptリファレンス](http://www.tohoho-web.com/js/index.htm)
  - リファレンスですが、入門書です。
+* [JavaScriptリファレンス＠MDN](https://developer.mozilla.org/ja/docs/Web/JavaScript)
+ - 言わずと知れた老舗です。
 
 ### JSまとめサイト
 * [初心者～中上級者まで！JavaScriptが学べる学習サイト12選](https://career.levtech.jp/guide/knowhow/article/53/)
