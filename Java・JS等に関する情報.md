@@ -4,6 +4,8 @@
  - ビデオでの説明なのでわかりやすい。ログイン（無料登録）が必要。
 * [とほほのWWW入門](http://www.tohoho-web.com/www.htm)
  - Web作成関連総合情報サイト。老舗的なサイトでわかりやすい。
+* [CODEPREP](https://codeprep.jp/)
+ - チュートリアルだけでなく実践編もついています。JSもJavaもあります。
 
 ## 課題形式（勉強した結果を試したい人向け）
 * [paiza](https://paiza.jp/)
@@ -32,6 +34,9 @@
  - リファレンスですが、入門書です。
 * [JavaScript＠MDN](https://developer.mozilla.org/ja/docs/Web/JavaScript)
  - チュートリアルとリファレンスが含まれています。言わずと知れた老舗です。
+* [JavaScript入門＆サンプル集](http://plusone.jpn.org/javascript/)
+* [JavaScript初心者入門講座](http://java-script.seesaa.net/category/2457640-1.html)
+ - ほんのちょっと課題がついています。
 
 ### JSまとめサイト
 * [初心者～中上級者まで！JavaScriptが学べる学習サイト12選](https://career.levtech.jp/guide/knowhow/article/53/)
