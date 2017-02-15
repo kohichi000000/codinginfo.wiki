@@ -37,8 +37,10 @@
 * [JavaScript入門＆サンプル集](http://plusone.jpn.org/javascript/)
 * [JavaScript初心者入門講座](http://java-script.seesaa.net/category/2457640-1.html)
  - ほんのちょっと課題がついています。
+* [JS入門＠同志社大](http://www-im.dwc.doshisha.ac.jp/~ariga/workshop/kisoFrame.html)
 
 ### JSまとめサイト
 * [初心者～中上級者まで！JavaScriptが学べる学習サイト12選](https://career.levtech.jp/guide/knowhow/article/53/)
 * [初心者でもほぼ無料でJavaScriptを勉強できるコンテンツ17選](http://bit.ly/1DKlQbC)
 * [JavaScript入門に最適なチュートリアルサイトまとめ・比較](https://mayonez.jp/1153)
+* [JavaScriptを勉強するならここだ](https://blog.codecamp.jp/javascript_school)
