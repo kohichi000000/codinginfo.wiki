@@ -3,7 +3,7 @@
 
 # Java
 * [一番簡単なJava入門](http://nobuo-create.net/category/java-beginner/) 
-* [Java8入門](http://dotinstall.com/lessons/basic_java_v2)
+* [Java8入門＠ドットインストール](http://dotinstall.com/lessons/basic_java_v2)
 
 # JavaScript
 * [初心者～中上級者まで！JavaScriptが学べる学習サイト12選](https://career.levtech.jp/guide/knowhow/article/53/)
