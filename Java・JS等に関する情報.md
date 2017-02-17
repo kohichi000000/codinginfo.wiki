@@ -16,10 +16,15 @@
 * [一番簡単なJava入門](http://nobuo-create.net/category/java-beginner/) 
  - 冒頭にも書かれていますが、「難しい言葉や表現は極力使わない」「初学者が理解しづらいポイントや、考え方のヒントをしっかり押さえている」「仕組みを理解する為に、徹底的に例を挙げる」「一覧表を記憶するよりも、その一覧表の意味するところを理解してもらう」「覚えるのは後回し。。」という特徴のある素敵なサイトです。
 * [Java8入門＠ドットインストール](http://dotinstall.com/lessons/basic_java_v2)
+  - 動画で学ぶやつ
 * [Java入門＠JavaDrive](http://www.javadrive.jp/start/)
+  - このページはJavaを使ったプログラムを始められる方を対象としたJavaの入門となっています。まずはJavaの文法について変数や演算子、そして条件分岐や繰り返しなどの処理の流れについて学習することでプログラムの基本的な仕組みを解説しています。その後、ファイルの入出力やコレクションについて確認し、最後にオブジェクト指向に基づいた記述方法について見ていきます。項目毎に簡単なサンプルを付けてありますので実際にプログラムを作成し実行して確認して頂けます。
 * [マンガでわかるJava入門](http://manga.crocro.com/?cat=java&pg=index)
+  - Javaというプログラム言語を、じっくりと時間を掛けてマンガで解説していくという入門者向けの講座です。架空の高校生たちに教える形式で、Javaの基礎から順に解説していきます。一通りのマンガを読めば、Javaのオブジェクト指向の概念について学べます。
 * [Java入門＠TECHSCORE](http://www.techscore.com/tech/Java/JavaIntro/index/)
+  - 導入からオブジェクト指向の概念、Javaプログラミングの基本を説明し、最終的には今巷で評判の(?)Webアプリケーション「三目並べ」を制作するところまでを目指します。読み進めて、実際に開発をしてみれば Java プログラミングの基本が身につけばと考えています。
 * [Java入門＠CODEZINE](https://codezine.jp/article/detail/1922)
+  - 作って覚えるJavaプログラミングのススメ
 * [Java入門＠keicode](http://java.keicode.com/)
 * [とほほのJava入門](http://www.tohoho-web.com/java/index.htm)
 
