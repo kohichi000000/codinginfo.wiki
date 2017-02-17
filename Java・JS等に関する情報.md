@@ -16,7 +16,7 @@
 * [一番簡単なJava入門](http://nobuo-create.net/category/java-beginner/) 
  - 冒頭にも書かれていますが、「難しい言葉や表現は極力使わない」「初学者が理解しづらいポイントや、考え方のヒントをしっかり押さえている」「仕組みを理解する為に、徹底的に例を挙げる」「一覧表を記憶するよりも、その一覧表の意味するところを理解してもらう」「覚えるのは後回し。。」という特徴のある素敵なサイトです。
 * [Java8入門＠ドットインストール](http://dotinstall.com/lessons/basic_java_v2)
-  - 動画で学ぶやつ
+  - ビデオによる説明
 * [Java入門＠JavaDrive](http://www.javadrive.jp/start/)
   - このページはJavaを使ったプログラムを始められる方を対象としたJavaの入門となっています。まずはJavaの文法について変数や演算子、そして条件分岐や繰り返しなどの処理の流れについて学習することでプログラムの基本的な仕組みを解説しています。その後、ファイルの入出力やコレクションについて確認し、最後にオブジェクト指向に基づいた記述方法について見ていきます。項目毎に簡単なサンプルを付けてありますので実際にプログラムを作成し実行して確認して頂けます。
 * [マンガでわかるJava入門](http://manga.crocro.com/?cat=java&pg=index)
@@ -38,12 +38,15 @@
 
 ## JS(JavaScript)
 * [JavaScript入門＠ドットインストール](http://dotinstall.com/lessons/basic_javascript_v2)
+  - ビデオによる説明
 * [マンガでわかるJavaScriptプログラミング講座](http://manga.crocro.com/?cat=js&pg=index)
+  - マンガで学びます。
 * [とほほのJavaScriptリファレンス](http://www.tohoho-web.com/js/index.htm)
  - リファレンスですが、入門書です。
 * [JavaScript＠MDN](https://developer.mozilla.org/ja/docs/Web/JavaScript)
  - チュートリアルとリファレンスが含まれています。言わずと知れた老舗です。
 * [JavaScript入門＆サンプル集](http://plusone.jpn.org/javascript/)
+  - サンプルがたくさん（それなりに）載ってます。
 * [JavaScript初心者入門講座](http://java-script.seesaa.net/category/2457640-1.html)
  - ほんのちょっと課題がついています。
 * [JS入門＠同志社大](http://www-im.dwc.doshisha.ac.jp/~ariga/workshop/kisoFrame.html)
