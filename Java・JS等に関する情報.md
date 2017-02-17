@@ -26,11 +26,15 @@
 * [Java入門＠CODEZINE](https://codezine.jp/article/detail/1922)
   - 作って覚えるJavaプログラミングのススメ
 * [Java入門＠keicode](http://java.keicode.com/)
+  - Java を始めて学習する人が、 Java を使ってプログラムを開発できるようになるための、 基本的な事柄について解説。 
 * [とほほのJava入門](http://www.tohoho-web.com/java/index.htm)
+  - かなり端的に説明されています。
 
 ### Javaマルチスレッドプログラミング
 * [マルチスレッドプログラミング＠TECHSCORE](http://www.techscore.com/tech/Java/JavaSE/Thread/index/)
+  - 読み進めて、実際に開発をしてみれば Java プログラミングの基本が身につけば...
 * [マルチスレッドプログラミング＠keicode](http://java.keicode.com/lang/multithreading.php)
+  - Java のマルチスレッド・プログラミングの基本的な事柄について説明。
 
 ## JS(JavaScript)
 * [JavaScript入門＠ドットインストール](http://dotinstall.com/lessons/basic_javascript_v2)
