@@ -29,6 +29,8 @@
   - Java を始めて学習する人が、 Java を使ってプログラムを開発できるようになるための、 基本的な事柄について解説。 
 * [とほほのJava入門](http://www.tohoho-web.com/java/index.htm)
   - かなり端的に説明されています。
+* [【課題】codingbat](http://codingbat.com/java)
+  - Javaの課題集です。Python版も併設。
 
 ### Javaマルチスレッドプログラミング
 * [マルチスレッドプログラミング＠TECHSCORE](http://www.techscore.com/tech/Java/JavaSE/Thread/index/)
